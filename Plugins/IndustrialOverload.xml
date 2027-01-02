@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<PluginData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+  <!-- never change the Id -->
+  <Id>4A10D0DE-2E1C-4966-9B49-47C18A8D421C</Id>
+  <RepoId>overload111/SE2IndustrialOverload</RepoId>
+  <FriendlyName>Industrial Overload</FriendlyName>
+  <Author>Benne</Author>
+  <Tooltip>Shields, nanites, hover, homing, hyperdrive and more for the Industrial Overload mod.</Tooltip>
+  <Description>Optional plugin for the Industrial Overload mod. It adds the functions that need code, because SE2 has no mod scripting yet: shields, nanite construction, hover height, homing missiles, hyperdrive, gyro boosters, ore detector range, charge bars, barrel recoil and solid beams.
+
+Needs the Industrial Overload mod in your world: https://steamcommunity.com/sharedfiles/filedetails/?id=3867078484
+Single player or your own hosted game. Experimental: work on a copy of your world.
+
+Source and help: https://github.com/overload111/SE2IndustrialOverload</Description>
+  <SourceDirectories>
+    <Directory>Game/</Directory>
+    <Directory>Logic/</Directory>
+    <Directory>SE2Core/</Directory>
+    <Directory>GlobalUsings.cs</Directory>
+    <Directory>SE2IOPlugin.cs</Directory>
+  </SourceDirectories>
+  <!-- both files land next to the DLL; config.json holds the defaults and is copied once to Pulsar's data folder -->
+  <Asset Name="blocks" Path="blocks.json" Placement="Bin" />
+  <Asset Name="config" Path="config.json" Placement="Bin" />
+  <Commit>2c96b6957fedf64b48f1515ce2046c2c9fa46be0</Commit>
+</PluginData>
